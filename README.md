@@ -16,19 +16,19 @@ Check out the live version here:
 
 ---
 
-✅ Features
-✨ Add new tasks
-📝 Edit existing tasks
-❌ Delete tasks
-✔ Mark tasks as completed (line-through effect)
-💾 Auto-save all tasks using localStorage
-⌨ Add tasks by pressing Enter key
-🎨 Styled with Tailwind CSS
+## ✅ Features
+- ✨ Add new tasks
+- 📝 Edit existing tasks
+- ❌ Delete tasks
+- ✔ Mark tasks as completed (line-through effect)
+- 💾 Auto-save all tasks using localStorage
+- ⌨ Add tasks by pressing Enter key
+- 🎨 Styled with Tailwind CSS
 
 ---
 
-🛠 Tech Used
-React (Vite)
-Tailwind CSS
-React Icons
-LocalStorage for persistence
+## 🛠 Tech Used
+- React (Vite)
+- Tailwind CSS
+- React Icons
+- LocalStorage for persistence
